@@ -1,0 +1,10 @@
+- [x] route name user ganti users
+- [x] tambahkan method all di constant
+- [x] pisahkan action edit user personal & account
+- [ ] setting seeder berdasarkan env
+- [ ] setting seeder create or update
+- [x] add "create" to managers migration filename
+- [x] improve sidebar show menu logic
+- [x] create variable "data" with user information in seeder, so it's easier to edit
+- [x] Remove "AuthenticateRoles" middleware and use policies for role-based authorization.
+- [x] add class "text-center" to user profile name in profile page.
